@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lit Signals + TypeORM + sqljs</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <h1>Clinical Domain Store Demo</h1>
+      <p class="intro">
+        This demo showcases a
+        <strong>Domain Store</strong>
+        pattern (ORM-like) with
+        <em>Lit Signals</em>
+        .
+        <br />
+        It separates
+        <strong>Auth</strong>
+        (Session) from
+        <strong>Clinical Data</strong>
+        (Patients, Tasks), using shared Repositories.
+      </p>
+
+      <!-- Auth Panel handles login/logout and role selection -->
+      <auth-panel></auth-panel>
+
+      <!-- Main Clinical Dashboard (only visible if specialist/admin) -->
+      <div id="main-content" style="margin-top: 1rem">
+        <!-- Logic could be inside a wrapper component, but here we just put the tag
+             and let it handle its own internal logic or rely on CSS/Lit conditional rendering if wrapped.
+             For simplicity, we just place it here. Its logic uses signals so it updates automatically.
+        -->
+        <clinical-dashboard></clinical-dashboard>
+      </div>
+
+      <!-- Debug Inspector -->
+    </div>
+    <auth-inspector></auth-inspector>
+    <!-- Load our modules -->
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

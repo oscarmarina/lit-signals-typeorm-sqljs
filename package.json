@@ -1,0 +1,31 @@
+{
+  "name": "@blockquote-playground/lit-signals-typeorm-sqljs",
+  "version": "0.0.1-rc.1",
+  "description": "Proof of concept: Lit Signals + TypeORM + sqljs. A reactive bridge that turns passive database queries into active UI updates.",
+  "keywords": [
+    "lit",
+    "web-component",
+    "typeorm",
+    "sqljs",
+    "signals",
+    "reflect-metadata"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/sql.js": "^1.4.9",
+    "vite": "7.3.0"
+  },
+  "dependencies": {
+    "@lit-labs/signals": "^0.2.0",
+    "lit": "^3.3.2",
+    "reflect-metadata": "^0.2.2",
+    "sql.js": "^1.13.0",
+    "typeorm": "^0.3.28"
+  }
+}
